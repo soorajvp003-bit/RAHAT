@@ -1,0 +1,47 @@
+# RAHAT: exclude unverified evaluation artifacts
+artifacts/performance/
+
+# Legacy CivicAI presentation
+artifacts/presentation/CivicAI_Technical_Presentation.pptx
+artifacts/presentation/presentation_preview.pdf
+
+# Legacy CivicAI-branded LinkedIn assets
+artifacts/linkedin/
+
+# Duplicate screenshot collections
+artifacts/screenshots/
+
+backend/venv/
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+
+# Python
+__pycache__/
+*.py[cod]
+venv/
+.venv/
+
+# Node.js
+node_modules/
+dist/
+
+# Local configuration
+.DS_Store
+Thumbs.db
+
+# Next.js build output
+.next/
+out/
+
+# TypeScript build cache
+*.tsbuildinfo
+
+# Dependency folders
+node_modules/
+
+# Python environments
+.venv/
+venv/
